@@ -1,0 +1,22 @@
+﻿@page
+@model infnet_razor_DR4_TP1.Pages.AddEventModel
+@{
+    ViewData["Title"] = "Adicionar Evento";
+}
+
+<h1>Adicionar Evento</h1>
+
+<form method="post">
+    <label>Titulo: <input asp-for="Title" /></label><br />
+    <label>Data: <input asp-for="Date" type="date" /></label><br />
+    <label>Local: <input asp-for="Location" /></label><br />
+    <button type="submit">Registrar</button>
+</form>
+
+@if (Model.Submitted)
+{
+    <p>Evento "@Model.Title" registrado com sucesso!</p>
+}
+
+<br />
+<a href="/">Voltar</a>

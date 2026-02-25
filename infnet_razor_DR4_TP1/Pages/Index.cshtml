@@ -1,0 +1,15 @@
+﻿@page
+@model infnet_razor_DR4_TP1.Pages.IndexModel
+@{
+    ViewData["Title"] = "Produtos";
+}
+
+<h1>Produtos</h1>
+<ul>
+    @foreach (var product in Model.Products)
+    {
+        <li>@product.Name - $@product.Price</li>
+    }
+</ul>
+<a href="/AddProduct">Adicionar Produto</a> |
+<a href="/AddEvent">Adicionar Evento</a>

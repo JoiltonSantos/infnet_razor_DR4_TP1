@@ -1,0 +1,22 @@
+﻿@page
+@model infnet_razor_DR4_TP1.Pages.AddProductModel
+@{
+    ViewData["Title"] = "Adicionar Produto";
+}
+
+<h1>Adicionar produto</h1>
+
+<form method="post">
+    <label>Nome: <input asp-for="Name" /></label><br />
+    <label>Preço: <input asp-for="Price" /></label><br />
+    <button type="submit">enviar</button>
+</form>
+
+@if (Model.Submitted)
+{
+    <p>Name: @Model.Name</p>
+    <p>Price: @Model.Price</p>
+}
+
+<br />
+<a href="/">Voltar</a>
